@@ -32,7 +32,7 @@ Built by **Abhilash Rathod** — trade surveillance and compliance, NISM PGDM (S
 
 ## Examples
 
-See [`examples/`](examples/) — test runs on real public documents, with their known gaps. (1 of 6 done, 2 drafts)
+See [`examples/`](examples/) — test runs on real public documents, with their known gaps. (4 of 6 done, 2 drafts)
 
 ## Disclaimer
 

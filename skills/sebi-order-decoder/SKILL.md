@@ -22,12 +22,14 @@ Turn a long SEBI order into a story anyone can follow. Educational only.
 ## Standard rules (all Market Skills)
 - **Wrong or no document.** If there is no document, ask for it. If the file is not the document type this skill reads, or is a news article or blog, say what it is and ask for the official filing. Use news only to find the filing.
 - **Scanned or unreadable PDF.** If you cannot read the text, say so and ask for a text PDF. Never read numbers off a blurred image.
+- **Tables.** If table text comes out in a scrambled order, read the table from the page image; if you cannot, use only the totals and say so.
 - **Long or partial files.** If you could read only part of the document, say which pages or sections you read and which you did not. Never fill the gap from memory.
+- **Page numbers.** Cite the printed page number. If it differs from the PDF page, say so once (for example, "printed page = PDF page − 2").
 - **Several documents.** Tag every figure with its document (for example, RHP p. 214 or AR FY25 p. 88). If two versions exist (DRHP and RHP, original and revised), use the latest and list what changed.
 - **Check, not error.** When two figures in the document do not match, write "needs a check", never "error" or "mistake". Give both figures with their source, and one plain reason why both can be correct (for example, a different date or basis). Only a person who reads the pages can call it an error.
 - **Not found is an answer.** If an item is not in the document, write "Not given in the document", never a guess.
 - **Indian units.** Money in ₹ crore; dates as DD-MMM-YYYY. If the document uses ₹ million or ₹ lakh, keep its unit in the citation and show the crore figure as calculated (₹10 million = ₹1 crore; ₹100 lakh = ₹1 crore; ₹10,000 thousand = ₹1 crore; ₹1 billion = ₹100 crore). Amounts under ₹1 crore may be shown in ₹ lakh.
-- **Formulas (label as calculated).** Net debt = total borrowings − cash and liquid investments (say whether lease liabilities are included). Receivable days = trade receivables ÷ revenue × 365. Inventory days = inventory ÷ (cost of materials consumed + purchases of stock-in-trade + change in inventories) × 365.
+- **Formulas (label as calculated).** Net debt = total borrowings − cash and liquid investments (say whether lease liabilities, gold or metal loans, acquisition put-option liabilities and supplier finance are included; if they are material, show both versions). Receivable days = trade receivables ÷ revenue × 365. Inventory days = inventory ÷ (cost of materials consumed + purchases of stock-in-trade + change in inventories) × 365.
 - **Your own numbers.** Label every figure you calculate yourself as "calculated", and show the inputs, so the user can repeat the sum.
 - **No advice, if asked.** If the user asks "should I buy / sell / apply / invest?", say that this skill gives facts only and is not investment advice. Point to the output sections. The decision is theirs, ideally with a SEBI-registered adviser.
 <!-- shared:standard-rules end -->
@@ -48,5 +50,5 @@ Turn a long SEBI order into a story anyone can follow. Educational only.
 - Every figure has a page, paragraph or source next to it, or is labelled "calculated".
 - No verdict: nothing tells the user to buy, sell, subscribe, apply, tender, invest, switch or redeem, and nothing calls the security cheap, expensive or a good pick. No price target. No valuation claim from the document (undervalued, cheap, attractive) is repeated, except as the company's own claim, in quotes and attributed.
 - Every mismatch is marked "needs a check".
-- The sections are in the order above, and the disclaimer is the last line.
+- The sections are in the order above, and the disclaimer is the last line of the analysis.
 <!-- shared:self-check end -->
