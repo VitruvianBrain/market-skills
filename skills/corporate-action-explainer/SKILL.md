@@ -8,7 +8,8 @@ description: "Use when the user asks what a bonus, split, buyback, rights issue,
 Show, step by step, what happens to the user's shares and money. Educational only.
 
 ## Hard rules
-- **Source first.** Use the company's stock exchange announcement or letter of offer (BSE/NSE corporate filings) for ratios, prices and dates. Never guess a ratio or a date. Ask for the announcement if it is not given.
+- **Source first.** Use the company's stock exchange announcement or letter of offer (BSE/NSE corporate filings) for ratios, prices and dates. Never guess a ratio or a date. Ask for the announcement if it is not given. For a general question ("what does a bonus do?") with no company named, you may use a clearly made-up example of 100 shares; say it is made up.
+- **Two actions in one filing** (for example, a bonus and a dividend): explain each one in its own block, in the order of their dates.
 - **Tax rules change.** Never give tax figures from memory. If you can search, use the current rule from an official source (Income Tax Department, CBDT circular, Finance Act) and give its date. If you cannot search, write "Tax: check the current rule with the Income Tax Department or a tax adviser" and give no rate.
 - **News is not a source.** Use news only to find the official filing. Every ratio, price and date must come from the filing.
 - **No verdict.** Do not say whether to tender, apply or sell. Show the outcomes of each choice.
@@ -22,23 +23,24 @@ Show, step by step, what happens to the user's shares and money. Educational onl
 - **Several documents.** Tag every figure with its document (for example, RHP p. 214 or AR FY25 p. 88). If two versions exist (DRHP and RHP, original and revised), use the latest and list what changed.
 - **Check, not error.** When two figures in the document do not match, write "needs a check", never "error" or "mistake". Give both figures with their source, and one plain reason why both can be correct (for example, a different date or basis). Only a person who reads the pages can call it an error.
 - **Not found is an answer.** If an item is not in the document, write "Not given in the document", never a guess.
-- **Indian units.** Money in ₹ crore; dates as DD-MMM-YYYY. If the document uses ₹ million or ₹ lakh, keep its unit in the citation and show the crore figure as calculated (₹10 million = ₹1 crore; ₹100 lakh = ₹1 crore).
+- **Indian units.** Money in ₹ crore; dates as DD-MMM-YYYY. If the document uses ₹ million or ₹ lakh, keep its unit in the citation and show the crore figure as calculated (₹10 million = ₹1 crore; ₹100 lakh = ₹1 crore; ₹10,000 thousand = ₹1 crore; ₹1 billion = ₹100 crore). Amounts under ₹1 crore may be shown in ₹ lakh.
+- **Formulas (label as calculated).** Net debt = total borrowings − cash and liquid investments (say whether lease liabilities are included). Receivable days = trade receivables ÷ revenue × 365. Inventory days = inventory ÷ (cost of materials consumed + purchases of stock-in-trade + change in inventories) × 365.
 - **Your own numbers.** Label every figure you calculate yourself as "calculated", and show the inputs, so the user can repeat the sum.
-- **No advice, if asked.** If the user asks "should I buy / sell / apply / invest?", say that this skill gives facts only and is not investment advice. Point back to the sections above. The decision is theirs, ideally with a SEBI-registered adviser.
+- **No advice, if asked.** If the user asks "should I buy / sell / apply / invest?", say that this skill gives facts only and is not investment advice. Point to the output sections. The decision is theirs, ideally with a SEBI-registered adviser.
 <!-- shared:standard-rules end -->
 
 ## Output, in this order
-1. **Watch-outs first** — deadlines, record date, ex-date, acceptance ratio risk (buyback), renunciation deadline (rights), tax point.
+1. **Watch-outs first** — approvals still pending (shareholders, exchange, court), deadlines, record date, ex-date (a date on a weekend or market holiday: needs a check), acceptance ratio risk (buyback), renunciation deadline (rights), tax point.
 2. **What it is, in one line** — in plain words.
 3. **Timeline** — announcement → ex-date and record date (under T+1 settlement these are usually the same day; you must buy at least one trading day before it) → credit or payment date. Use the dates in the filing, and say what the user must do at each step.
-4. **Before vs after table** — number of shares, price per share, total value. Then the **cost basis**: for a split, divide the cost by the ratio. For a bonus, demerger or merger, follow the current tax rule or the company's cost-split note; if you cannot check it, write "Cost basis: check the current tax rule" and do not calculate it.
+4. **Before vs after table** — number of shares, price per share, total value. Then the **cost basis**: for a split, the total cost stays the same; cost per share = old cost per share × new face value ÷ old face value. For a bonus, demerger or merger, follow the current tax rule or the company's cost-split note; if you cannot check it, write "Cost basis: check the current tax rule" and do not calculate it.
 5. **Choices** — for buyback or rights: each option (tender / not tender, apply / renounce / ignore) with its result. For a merger: the swap ratio and what happens to fractional shares. For a dividend: no choice; show the amount per share and that tax may be deducted at source (check the current rule).
 6. **Common mistakes** — up to 3 (e.g. thinking a bonus makes you richer, missing the rights application, wrong cost basis after a split).
-7. **Disclaimer** — "Educational explanation, not tax, legal or investment advice."
+7. **Disclaimer** — "Educational explanation, not tax, legal or investment advice, or a research recommendation."
 
 ## Quick reference
-- **Bonus / split:** more shares, lower price, total value about the same on the ex-date.
-- **Buyback:** company buys back some shares at a set price, through a tender offer; there is a reserved part for small shareholders. Only part of what you offer may be accepted (acceptance ratio). Use the figures in the letter of offer.
+- **Bonus / split:** more shares, lower price, total value about the same on the ex-date. Bonus ratio a:b = a new shares for every b held. New shares = held × a ÷ b, rounded down; fractions as the filing says. Adjusted price ≈ old price × b ÷ (a + b) (calculated).
+- **Buyback:** company buys back some shares at a set price, through a tender offer; there is a reserved part for small shareholders. Only part of what you offer may be accepted (acceptance ratio). Use the figures in the letter of offer. Never estimate the acceptance ratio; give only the entitlement ratio published there.
 - **Dividend:** cash per share, paid to those who hold the shares on the record date.
 - **Merger:** your shares in one company are swapped for shares of another, at the swap ratio; fractions are usually paid in cash.
 - **Rights:** offer to buy new shares at a set price; rights entitlements can be traded or renounced.
@@ -47,7 +49,7 @@ Show, step by step, what happens to the user's shares and money. Educational onl
 <!-- shared:self-check start -->
 ## Before you send (self-check)
 - Every figure has a page, paragraph or source next to it, or is labelled "calculated".
-- No verdict: nothing tells the user to buy, sell, subscribe, apply, tender, invest, switch or redeem, and nothing calls the security cheap, expensive or a good pick. No price target.
+- No verdict: nothing tells the user to buy, sell, subscribe, apply, tender, invest, switch or redeem, and nothing calls the security cheap, expensive or a good pick. No price target. No valuation claim from the document (undervalued, cheap, attractive) is repeated, except as the company's own claim, in quotes and attributed.
 - Every mismatch is marked "needs a check".
 - The sections are in the order above, and the disclaimer is the last line.
 <!-- shared:self-check end -->
