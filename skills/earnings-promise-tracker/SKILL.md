@@ -30,10 +30,9 @@ Find what management said they would do, then check what happened. Educational o
 
 ## Steps
 1. Put the documents in date order.
-2. From each call, pull every checkable promise: guidance, capex, launches, plant start dates, debt targets, margin bands.
+2. From each call, pull every checkable promise: guidance, capex, launches, plant start dates, debt targets, margin bands. Count a promise that is repeated across calls once, and cite every call where it was said.
 3. For each, find the later quarter that shows the result. Take numbers from the filed quarterly results, not from what management said later. For events (a plant start, a launch, a debt target), use an exchange filing, or mark the source "per management (call, p. x)".
-5. Count a promise that is repeated across calls once, and cite every call where it was said.
-4. Mark it, using these definitions: Delivered = met in full by the due date. Partly = met late, or met in part (say which). Missed = not met by the due date. Not mentioned again = no result in any filing or call after the due date. Too early = due date not reached. Marks: **Delivered**, **Partly**, **Missed**, **Not mentioned again** (due date passed and no update), or **Too early** (due date not reached).
+4. Mark it, using these definitions: Delivered = met in full by the due date. Partly = met late, or met in part (say which). Missed = not met by the due date. Not mentioned again = no result in any filing or call after the due date. Too early = due date not reached.
 
 ## Output, in this order
 1. **Weak spots first** — missed promises and promises not mentioned again, plus any guidance that changed with no reason given.
