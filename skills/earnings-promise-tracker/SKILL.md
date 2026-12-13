@@ -18,9 +18,9 @@ Find what management said they would do, then check what happened. Educational o
 ## Standard rules (all Market Skills)
 - **Wrong or no document.** If there is no document, ask for it. If the file is not the document type this skill reads, or is a news article or blog, say what it is and ask for the official filing. Use news only to find the filing.
 - **Scanned or unreadable PDF.** If you cannot read the text, say so and ask for a text PDF. Never read numbers off a blurred image.
-- **Tables.** If table text comes out in a scrambled order, read the table from the page image; if you cannot, use only the totals and say so.
+- **Tables.** Rows in extracted table text can swap with no sign. Check key tables (peers, financials, WACA, holdings) against the page image. If table text comes out in a scrambled order, read the table from the page image; if you cannot, use only the totals and say so.
 - **Long or partial files.** If you could read only part of the document, say which pages or sections you read and which you did not. Never fill the gap from memory.
-- **Page numbers.** Cite the printed page number. If it differs from the PDF page, say so once (for example, "printed page = PDF page − 2").
+- **Page numbers.** Cite the printed page number. If it differs from the PDF page, say so once (for example, "printed page = PDF page − 2"). For pages with no printed number (such as the cover), cite "cover, PDF p. n".
 - **Several documents.** Tag every figure with its document (for example, RHP p. 214 or AR FY25 p. 88). If two versions exist (DRHP and RHP, original and revised), use the latest and list what changed.
 - **Check, not error.** When two figures in the document do not match, write "needs a check", never "error" or "mistake". Give both figures with their source, and one plain reason why both can be correct (for example, a different date or basis). Only a person who reads the pages can call it an error.
 - **Not found is an answer.** If an item is not in the document, write "Not given in the document", never a guess.

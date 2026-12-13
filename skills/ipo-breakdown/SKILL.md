@@ -11,7 +11,7 @@ Turn a DRHP/RHP into a breakdown a new investor can read in 5 minutes. Education
 - **Source first.** Use only the DRHP/RHP the user gives (or the official copy on sebi.gov.in / nseindia.com / bseindia.com). Never use figures from memory. If no document is available, ask for it.
 - **Cite pages.** Every number gets the page number of the offer document, e.g. (RHP p. 214).
 - **No verdict.** Never say subscribe, avoid, buy, sell, or give a price target or listing-gain guess. Do not use grey market premium (GMP).
-- **DRHP vs RHP.** A DRHP (draft) has no price band, lot size, dates or final issue size. For a DRHP, write "Not in DRHP; set in the RHP / price band notice" for these items, for valuation at the band, for the Fresh Issue / OFS % split, for selling shareholders' cost and WACA vs the offer price, and for any P/E. Never guess them, and never use a pre-IPO or other proxy price.
+- **DRHP vs RHP.** A DRHP (draft) has no price band, lot size, dates or final issue size. For a DRHP, or an RHP whose price band is blank ([●]), write "Not in the document; set in the RHP / price band notice" for these items, for valuation at the band, for the Fresh Issue / OFS % split, for selling shareholders' cost and WACA vs the offer price, and for any P/E. Never guess them, and never use a pre-IPO or other proxy price.
 - **SME IPO.** If this is an SME IPO (NSE Emerge / BSE SME), say so in the first line. SME rules and risks differ from a main-board IPO.
 - **Plain words.** Explain each term the first time, in everyday words, in the order things happen (e.g. "the company sells new shares → money goes to the company").
 
@@ -19,9 +19,9 @@ Turn a DRHP/RHP into a breakdown a new investor can read in 5 minutes. Education
 ## Standard rules (all Market Skills)
 - **Wrong or no document.** If there is no document, ask for it. If the file is not the document type this skill reads, or is a news article or blog, say what it is and ask for the official filing. Use news only to find the filing.
 - **Scanned or unreadable PDF.** If you cannot read the text, say so and ask for a text PDF. Never read numbers off a blurred image.
-- **Tables.** If table text comes out in a scrambled order, read the table from the page image; if you cannot, use only the totals and say so.
+- **Tables.** Rows in extracted table text can swap with no sign. Check key tables (peers, financials, WACA, holdings) against the page image. If table text comes out in a scrambled order, read the table from the page image; if you cannot, use only the totals and say so.
 - **Long or partial files.** If you could read only part of the document, say which pages or sections you read and which you did not. Never fill the gap from memory.
-- **Page numbers.** Cite the printed page number. If it differs from the PDF page, say so once (for example, "printed page = PDF page − 2").
+- **Page numbers.** Cite the printed page number. If it differs from the PDF page, say so once (for example, "printed page = PDF page − 2"). For pages with no printed number (such as the cover), cite "cover, PDF p. n".
 - **Several documents.** Tag every figure with its document (for example, RHP p. 214 or AR FY25 p. 88). If two versions exist (DRHP and RHP, original and revised), use the latest and list what changed.
 - **Check, not error.** When two figures in the document do not match, write "needs a check", never "error" or "mistake". Give both figures with their source, and one plain reason why both can be correct (for example, a different date or basis). Only a person who reads the pages can call it an error.
 - **Not found is an answer.** If an item is not in the document, write "Not given in the document", never a guess.
@@ -46,15 +46,15 @@ Turn a DRHP/RHP into a breakdown a new investor can read in 5 minutes. Education
 ## Red-flag checklist
 - Offer for Sale is more than 50% of the issue
 - Selling shareholders' cost of acquisition is far below the offer price
-- Weighted average cost of acquisition (WACA) for the last 1 year, 18 months or 3 years far below the offer price (see the WACA tables in the "Offer Document Summary" and "Basis for Offer Price"); show offer price ÷ WACA (calculated)
+- Weighted average cost of acquisition (WACA) for the last 1 year, 18 months or 3 years far below the offer price (see the WACA tables in the "Offer Document Summary" and "Basis for Offer Price"; if there is no Offer Document Summary, use the WACA notes in "Capital Structure"); show offer price ÷ WACA (calculated)
 - CFO negative or much lower than PAT for 2+ years
 - Receivables or inventory growing faster than revenue
-- Large related-party transactions (as % of revenue)
-- Top 5 customers or suppliers above 50% share
-- Contingent liabilities or litigation above 20% of net worth
+- Related-party transactions above 10% of revenue, or a related party among the top 5 customers or suppliers
+- Top 10 customers or suppliers above 50% share (report the buckets the document gives, for example top 1, 3 and 10)
+- Contingent liabilities or litigation above 20% of net worth (each on its own; leave out capital commitments; net worth = equity of the owners)
 - Promoter shares pledged
 - Auditor qualifications, emphasis of matter or recent auditor change
-- General corporate purposes above 20% of the fresh issue, or vague objects of the issue
+- General corporate purposes above 20% of the fresh issue, or vague objects of the issue. If the amount is blank ([●]), show the maximum (calculated) = fresh issue − the other objects
 - Obvious listed peers missing from the peer table (needs a check; name the peer only, give no figures for it)
 
 <!-- shared:self-check start -->
