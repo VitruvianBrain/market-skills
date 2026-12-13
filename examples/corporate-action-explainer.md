@@ -9,7 +9,7 @@
 
 ## 1. Watch-outs first
 - **This bonus is already complete.** The record date was 30-Nov-2026. If you buy now, you do not get bonus shares.
-- **Your cost per share is now half.** Update it in your own records, or your capital-gains figure will be wrong.
+- **Cost basis: check the current tax rule.** For bonus shares, Indian tax rules treat the cost of the original and the bonus shares in a special way. ⚠ This test run first said "your cost per share is now half"; that is not safe. The skill now tells the user to check the rule.
 - **Tax point:** the cost of bonus shares and their holding period follow special income-tax rules. ⚠ This test run did not check the current rule. Check it on incometaxindia.gov.in before you sell.
 
 ## 2. What it is
@@ -41,7 +41,7 @@ None. A bonus is automatic, and you cannot refuse it.
 ## 6. Common mistakes
 1. **"I got free money."** No. The total value stays the same.
 2. **"The share fell 50%, so I lost money."** No. You now have twice the shares.
-3. **Wrong cost basis:** after the bonus, your 200 shares cost P per 2 shares, not P each.
+3. **Wrong cost basis:** do not simply halve your cost after a bonus. Check the current tax rule for the cost of bonus shares.
 
 ## 7. Disclaimer
 Educational explanation, not tax, legal or investment advice.

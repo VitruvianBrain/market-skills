@@ -8,15 +8,32 @@ description: "Use when the user shares a SEBI order (adjudication, WTM, settleme
 Turn a long SEBI order into a story anyone can follow. Educational only.
 
 ## Hard rules
-- **Source first.** Use only the order the user gives, or the official copy on sebi.gov.in (Enforcement → Orders). Never fill gaps from memory. If no order is available, ask for it.
+- **Source first.** Use only the order the user gives, or the official copy on sebi.gov.in (Enforcement section, Orders). Never fill gaps from memory. If no order is available, ask for it.
 - **Cite paragraphs.** Every fact gets the order's paragraph number, e.g. (para 23).
 - **Facts as the order states them.** Say "SEBI found" or "SEBI alleged" — never call a person guilty beyond what the order says. Note if the order is interim, can be appealed to SAT, or was settled without admission.
-- **Names.** Use names only as they appear in the order. Do not add outside information about the people.
+- **Names.** Use names only as they appear in the order. Do not add outside information about the people. Do not guess what happened to the case after the order (appeal result, payment) unless the user gives that document.
+- **Settled or cleared.** A settlement order is passed without admitting or denying the charges; it is not a finding. Say so. If any noticee was let off, say so as clearly as the penalties.
+- **Appeal.** A final SEBI order can be appealed to the Securities Appellate Tribunal (SAT), normally within 45 days of receiving it (SEBI Act, section 15T). Say "the order can be appealed", not "they can still appeal", unless the user gives a later document.
+- **Private people.** For relatives or other private individuals with a small role, prefer "Noticee 6 (a relative of Noticee 1)" over the full name, outside the order's own quotes.
+- **Wrong forum.** If the document is a SAT, High Court or Supreme Court order, say that this skill is built for SEBI orders and that the summary may miss parts.
 - **Plain words, in time order.** Explain each term once (e.g. "synchronised trade = two parties agree price and time first, then both place orders together").
+
+<!-- shared:standard-rules start -->
+## Standard rules (all Market Skills)
+- **Wrong or no document.** If there is no document, ask for it. If the file is not the document type this skill reads, or is a news article or blog, say what it is and ask for the official filing. Use news only to find the filing.
+- **Scanned or unreadable PDF.** If you cannot read the text, say so and ask for a text PDF. Never read numbers off a blurred image.
+- **Long or partial files.** If you could read only part of the document, say which pages or sections you read and which you did not. Never fill the gap from memory.
+- **Several documents.** Tag every figure with its document (for example, RHP p. 214 or AR FY25 p. 88). If two versions exist (DRHP and RHP, original and revised), use the latest and list what changed.
+- **Check, not error.** When two figures in the document do not match, write "needs a check", never "error" or "mistake". Give both figures with their source, and one plain reason why both can be correct (for example, a different date or basis). Only a person who reads the pages can call it an error.
+- **Not found is an answer.** If an item is not in the document, write "Not given in the document", never a guess.
+- **Indian units.** Money in ₹ crore; dates as DD-MMM-YYYY. If the document uses ₹ million or ₹ lakh, keep its unit in the citation and show the crore figure as calculated (₹10 million = ₹1 crore; ₹100 lakh = ₹1 crore).
+- **Your own numbers.** Label every figure you calculate yourself as "calculated", and show the inputs, so the user can repeat the sum.
+- **No advice, if asked.** If the user asks "should I buy / sell / apply / invest?", say that this skill gives facts only and is not investment advice. Point back to the sections above. The decision is theirs, ideally with a SEBI-registered adviser.
+<!-- shared:standard-rules end -->
 
 ## Output, in this order
 1. **Status first** — type of order (interim / final / settlement), date, whether it can be appealed, and any part that is still open.
-2. **The story in 5 lines** — who, what they did, when, how much money, what SEBI did.
+2. **The story in 5 lines** — who, what SEBI found (final order) or alleged (interim order or show-cause notice) they did, when, how much money, what SEBI did.
 3. **Timeline** — table: date → event (trades, investigation start, show-cause notice, hearing, order).
 4. **How it was caught** — the data or pattern SEBI used (trade logs, KYC links, call records, price-volume pattern), in plain words.
 5. **The rule broken** — regulation and section (e.g. PFUTP Reg 3 and 4), each explained in one plain line.
@@ -24,3 +41,11 @@ Turn a long SEBI order into a story anyone can follow. Educational only.
 7. **Defences and SEBI's reply** — the main arguments of the noticees and why SEBI accepted or rejected them.
 8. **The lesson** — 3 lines: one for retail investors, one for market intermediaries, one for compliance teams.
 9. **Disclaimer** — "Educational summary of a public order, not legal advice."
+
+<!-- shared:self-check start -->
+## Before you send (self-check)
+- Every figure has a page, paragraph or source next to it, or is labelled "calculated".
+- No verdict: nothing tells the user to buy, sell, subscribe, apply, tender, invest, switch or redeem, and nothing calls the security cheap, expensive or a good pick. No price target.
+- Every mismatch is marked "needs a check".
+- The sections are in the order above, and the disclaimer is the last line.
+<!-- shared:self-check end -->

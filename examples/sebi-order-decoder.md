@@ -7,7 +7,7 @@
 
 ## 1. Status
 - **Final order** under SEBI Act ss. 11, 11B (cover page). Interim Order-cum-SCN was dated 26-Apr-2024 (para 1).
-- Noticees 5–8 appealed the interim order to SAT; SAT stayed it for them on deposit (paras 6, 8). The operative part does not mention a further appeal. Any noticee can still appeal this final order to SAT.
+- Noticees 5–8 appealed the interim order to SAT; SAT stayed it for them on deposit (paras 6, 8). The operative part does not mention a further appeal. The final order can be appealed to SAT (normally within 45 days of receipt).
 - ⚠ The order date was not visible in the text read. The file is from SEBI's April 2026 folder.
 
 ## 2. The story in 5 lines

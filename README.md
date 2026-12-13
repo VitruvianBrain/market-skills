@@ -12,7 +12,7 @@ Built by **Abhilash Rathod** — trade surveillance and compliance, NISM PGDM (S
 | [sebi-order-decoder](skills/sebi-order-decoder/SKILL.md) | A SEBI enforcement order | The story, timeline, how it was caught, penalty, lesson |
 | [earnings-promise-tracker](skills/earnings-promise-tracker/SKILL.md) | Earnings call transcripts | Promise-vs-delivery scorecard |
 | [annual-report-red-flags](skills/annual-report-red-flags/SKILL.md) | An annual report | Accounting, governance and related-party flags |
-| [corporate-action-explainer](skills/corporate-action-explainer/SKILL.md) | A bonus / split / buyback / rights announcement | What happens to your shares, step by step |
+| [corporate-action-explainer](skills/corporate-action-explainer/SKILL.md) | A bonus, split, buyback, rights, dividend, demerger or merger announcement | What happens to your shares, step by step |
 | [mf-factsheet-reader](skills/mf-factsheet-reader/SKILL.md) | A mutual fund factsheet | Cost, risk, holdings and overlap in plain words |
 
 ## The standard every skill follows
@@ -32,11 +32,11 @@ Built by **Abhilash Rathod** — trade surveillance and compliance, NISM PGDM (S
 
 ## Examples
 
-See [`examples/`](examples/) — one real output per skill. (3 of 6 done)
+See [`examples/`](examples/) — test runs on real public documents, with their known gaps. (3 of 6 done)
 
 ## Disclaimer
 
-See [DISCLAIMER.md](DISCLAIMER.md). These skills are for education. They are not investment, tax or legal advice, and not research recommendations under the SEBI (Research Analysts) Regulations.
+See [DISCLAIMER.md](DISCLAIMER.md). These skills are for education. They are not investment, tax or legal advice, and not research recommendations or investment advice under the SEBI (Research Analysts) or (Investment Advisers) Regulations.
 
 ## License
 

@@ -11,7 +11,7 @@ Page numbers are the **RHP pages** that the abridged prospectus cites.
 |---|---|---|
 | **Selling shareholders' cost is far below the offer price** | The promoters selling in the OFS paid ₹15.28 and ₹5.00 per share. A pre-IPO placement was at ₹270 | Abridged prospectus §9; pre-IPO note |
 | **Shares bought cheaply in the last 18 months** | Weighted average price for the last 18 months was ₹10.20, compared with ₹270 for the last year | RHP p.177 |
-| **Large litigation** | ₹108.7 crore against the company. This is about 26% of the FY26 net worth of ₹421.5 crore | RHP p.479 |
+| **Large litigation** | ₹108.7 crore against the company. This is about 26% (calculated: 108.7 ÷ 421.5) of the FY26 net worth of ₹421.5 crore | RHP p.479 |
 | **Auditor wording — needs a check** | One part mentions emphasis-of-matter paragraphs for FY25 and FY24; another says no qualifications. These may not conflict (an emphasis of matter is not a qualification) | RHP pp.40, 472 |
 | **Shareholding figures differ — needs a check** | 2,25,69,244 shares in one section vs 2,22,89,244 in the holding table. The two tables may use different dates | §9 vs p.102 |
 | **Pre-IPO placement date — needs a check** | Dated "September 26, 2025". This can be correct if the DRHP was filed in 2025 | Pre-IPO note |
@@ -23,7 +23,7 @@ A Gujarat steel company. It melts scrap in electric arc furnaces and sells TMT b
 
 ## 3. Issue structure
 - **Fresh Issue: up to ₹290 crore.** The company sells new shares, so this money goes to the company. The issue was cut by ₹49.6 crore after a pre-IPO placement of 18.38 lakh shares at ₹270.
-- **Offer for Sale: 10 lakh shares**, 5 lakh each from Inamulhaq and Abdulhaq Iraki. This money goes to the promoters. At about ₹270, the OFS is only about 8% of the issue.
+- **Offer for Sale: 10 lakh shares**, 5 lakh each from Inamulhaq and Abdulhaq Iraki. This money goes to the promoters. At about ₹270, the OFS is only about 8% of the issue (calculated: 10 lakh × ₹270 = ₹27 crore; 27 ÷ (290 + 27) ≈ 8.5%; ₹270 is the pre-IPO price, not the issue price).
 - **Dates:** anchor bidding 24-Sep-2026; open 25-Sep-2026; close 29-Sep-2026 (RHP p.74).
 - ⚠ The price band and lot size are not in this document.
 
@@ -48,7 +48,7 @@ A Gujarat steel company. It melts scrap in electric arc furnaces and sells TMT b
 **Plain reading:** profit and cash flow grew. CFO was below PAT in FY24, but above it in FY25 and FY26. Debt almost doubled in FY25. Return on net worth fell each year.
 
 ## 6. Valuation vs peers
-⚠ **Not available in this document.** The abridged prospectus does not give the P/E at the price band or the peer list. FY26 EPS is ₹14.91. At the ₹270 pre-IPO price, that is a P/E of about 18×. This is not the issue price.
+⚠ **Not available in this document.** The abridged prospectus does not give the P/E at the price band or the peer list. FY26 EPS is ₹14.91. At the ₹270 pre-IPO price, that is a P/E of about 18× (calculated: 270 ÷ 14.91). This is not the issue price.
 
 ## 7. Shareholding (RHP p.102)
 - Promoters hold 81.28% before the offer, and the promoter group holds 15.35% more.
