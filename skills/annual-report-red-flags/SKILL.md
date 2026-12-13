@@ -37,7 +37,7 @@ Read an annual report the way a forensic analyst does. Educational only.
 - Large "other income" or "other expenses" with no detail
 - Capitalised expenses growing fast (interest, development cost)
 - Changes in accounting policy or depreciation method
-- Contingent liabilities large vs net worth
+- Contingent liabilities above 20% of net worth
 - Loans or advances to parties that are not named or not explained
 
 **Governance**

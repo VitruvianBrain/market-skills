@@ -11,7 +11,7 @@ Turn a DRHP/RHP into a breakdown a new investor can read in 5 minutes. Education
 - **Source first.** Use only the DRHP/RHP the user gives (or the official copy on sebi.gov.in / nseindia.com / bseindia.com). Never use figures from memory. If no document is available, ask for it.
 - **Cite pages.** Every number gets the page number of the offer document, e.g. (RHP p. 214).
 - **No verdict.** Never say subscribe, avoid, buy, sell, or give a price target or listing-gain guess. Do not use grey market premium (GMP).
-- **DRHP vs RHP.** A DRHP (draft) has no price band, lot size, dates or final issue size. For a DRHP, write "Not in DRHP; set in the RHP / price band notice" for these items, for valuation at the band, for the Fresh Issue / OFS % split, for selling shareholders' cost vs the offer price, and for any P/E. Never guess them, and never use a pre-IPO or other proxy price.
+- **DRHP vs RHP.** A DRHP (draft) has no price band, lot size, dates or final issue size. For a DRHP, write "Not in DRHP; set in the RHP / price band notice" for these items, for valuation at the band, for the Fresh Issue / OFS % split, for selling shareholders' cost and WACA vs the offer price, and for any P/E. Never guess them, and never use a pre-IPO or other proxy price.
 - **SME IPO.** If this is an SME IPO (NSE Emerge / BSE SME), say so in the first line. SME rules and risks differ from a main-board IPO.
 - **Plain words.** Explain each term the first time, in everyday words, in the order things happen (e.g. "the company sells new shares → money goes to the company").
 
@@ -44,7 +44,7 @@ Turn a DRHP/RHP into a breakdown a new investor can read in 5 minutes. Education
 ## Red-flag checklist
 - Offer for Sale is more than 50% of the issue
 - Selling shareholders' cost of acquisition is far below the offer price
-- Weighted average cost of acquisition (WACA) for the last 1 year, 18 months or 3 years far below the offer price (see the WACA table in "Basis for Offer Price")
+- Weighted average cost of acquisition (WACA) for the last 1 year, 18 months or 3 years far below the offer price (see the WACA tables in the "Offer Document Summary" and "Basis for Offer Price"); show offer price ÷ WACA (calculated)
 - CFO negative or much lower than PAT for 2+ years
 - Receivables or inventory growing faster than revenue
 - Large related-party transactions (as % of revenue)

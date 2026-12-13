@@ -32,7 +32,7 @@ Turn a mutual fund factsheet into plain facts. Educational only.
 ## Output, in this order
 1. **Watch-outs first** — expense ratio (call it high only against a category figure from an official source that you cite), regular plan instead of direct, risk-o-meter level, large exit load, high concentration (top 10 holdings > 50%), style drift (holdings do not match the category), fund manager change.
 2. **The fund in one line** — category, benchmark, AUM, risk-o-meter.
-3. **Cost** — expense ratio (direct vs regular plan). Then a "calculated" example: ₹1 lakh for 10 years at an assumed 10% a year before costs (say that 10% is an assumption, not a forecast). Value = 1,00,000 × (1 + 0.10 − expense ratio)^10, with the expense ratio as a decimal (1.5% = 0.015). This is an approximation. Show the value for the direct and the regular plan, and the difference in ₹.
+3. **Cost** — expense ratio (direct vs regular plan). Then a "calculated" example: ₹1 lakh for 10 years at an assumed 10% a year before costs (say that 10% is an assumption, not a forecast). Value = 1,00,000 × (1 + 0.10 − expense ratio)^10, with the expense ratio as a decimal (1.5% = 0.015). This is an approximation. Show the value for the direct and the regular plan, and the difference in ₹. If the factsheet gives both a base expense ratio and a total expense ratio, use the total for this example and say which one you used.
 4. **Returns vs benchmark** — 1, 3, 5 years, if the factsheet gives them.
 5. **Risk numbers** — standard deviation, beta, Sharpe ratio, each explained in one plain line; for debt funds: YTM, modified duration, credit quality.
 6. **Holdings** — top 10, sector split, market-cap split.
