@@ -2,7 +2,7 @@
 
 # Annual Report Red-Flag Reader: Titan Company Ltd, Annual Report 2025-26
 
-Source used: /Users/abhilash/Code/market-skills-tests/txt/titan_ar_fy26.txt (text version of the official Annual Report 2025-26 from https://www.titancompany.in/investors/annual-reports, 472 PDF pages)
+Source used: titan_ar_fy26.txt (text version of the official Annual Report 2025-26 from https://www.titancompany.in/investors/annual-reports, 472 PDF pages)
 Skill version: commit c6eb72a
 
 **Page convention.** "p. n" is the printed page number of the annual report. In this file, printed page = PDF page − 2 (checked on 28 pages). Example: AR FY26 p. 373 = PDF p. 375.

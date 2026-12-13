@@ -2,7 +2,7 @@
 
 # MF Factsheet Reader test: Parag Parikh Flexi Cap Fund, with overlap vs Parag Parikh ELSS Tax Saver Fund
 
-Source used: `/Users/abhilash/Code/market-skills-tests/raw/ppfas_factsheet_nov2026.pdf`, the PPFAS Mutual Fund Factsheet for November 2026, downloaded from https://amc.ppfas.com/downloads/factsheet/ (32 pages).
+Source used: `ppfas_factsheet_nov2026.pdf`, the PPFAS Mutual Fund Factsheet for November 2026, downloaded from https://amc.ppfas.com/downloads/factsheet/ (32 pages).
 Skill version: commit c6eb72a
 
 Test request: "Explain Parag Parikh Flexi Cap Fund from this factsheet, and show the overlap with Parag Parikh ELSS Tax Saver Fund." The ELSS scheme is in the file (pp. 6-9), so no substitute was needed.
@@ -242,7 +242,7 @@ Gaps:
 5. **The skill's cost and holdings rules cover only one fund.** For the second fund, I applied the same cost example myself.
 6. **Tool gap.** The Read tool could not render the PDF because pdftoppm is missing. I used macOS PDFKit for text and page images. Table text came out in scrambled order, so I read the tables from the page images.
 
-**Spot check.** I re-opened each cited page: the page image, plus the text file `/Users/abhilash/Code/market-skills-tests/txt/ppfas_factsheet_nov2026.txt`.
+**Spot check.** I re-opened each cited page: the page image, plus the text file `ppfas_factsheet_nov2026.txt`.
 
 | # | Figure | Cited | Re-opened page shows | Result |
 |---|---|---|---|---|
