@@ -1,8 +1,6 @@
-# The standard
+# Rules
 
-[← back to README](../README.md)
-
-These six rules apply to every skill in the pack. They are maintained in [`shared/`](../shared/) and synced into each `SKILL.md`.
+These six rules apply to every skill. They are maintained in [`shared/`](../shared/) and synced into each `SKILL.md`.
 
 1. **Source first** — only the official document; no figures from memory.
 2. **Cited** — every number has a page or paragraph number.
@@ -11,9 +9,7 @@ These six rules apply to every skill in the pack. They are maintained in [`share
 5. **Plain words** — each term explained once, in the order things happen.
 6. **Check, not error** — a mismatch is “needs a check” until a person reads the page.
 
-## Shared operational rules
-
-Also in every skill:
+## Also in every skill
 
 - Wrong or missing document → ask for the official filing.
 - Scanned / unreadable PDF → stop; do not invent numbers from images.

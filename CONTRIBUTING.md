@@ -1,13 +1,13 @@
 # Contributing
 
-Thanks for improving Market Skills.
+Thanks for improving this pack.
 
 ## In scope
 
 - Fixes to a skill’s **procedure** (citation habit, hard rule, output order).
 - Shared-rule edits in `shared/`, then `python3 tools/sync-shared.py`.
 - New **examples** from public official filings, with known gaps listed at the end.
-- Clearer install / docs under `documentation/`.
+- Clearer setup / guide pages under `guide/`.
 
 ## Out of scope
 

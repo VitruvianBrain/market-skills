@@ -39,18 +39,18 @@ Restart the agent, attach an **official** PDF, then invoke by name (`/ipo-breakd
 
 Claude.ai: zip a skill folder → Settings → Capabilities → Skills → upload.
 
-Agent-specific paths (Codex, Cursor, plugin marketplace, manual copy): [documentation/install.md](./documentation/install.md).
+More paths: [guide/setup.md](./guide/setup.md).
 
 ---
 
-## Try one
+## First run
 
 1. Install the pack.
 2. Attach a public RHP or SEBI order PDF.
 3. Run `/ipo-breakdown` or `/sebi-order-decoder`.
 4. Open one cited page and spot-check a figure.
 
-More detail: [documentation/quickstart.md](./documentation/quickstart.md).
+Details: [guide/first-run.md](./guide/first-run.md).
 
 ---
 
@@ -65,7 +65,7 @@ Every skill follows the same rules (also in [`shared/`](./shared/) and synced in
 5. **Plain words** — terms explained once, in time order.
 6. **Check, not error** — mismatches wait for a human page read.
 
-How a run proceeds: [documentation/how-it-works.md](./documentation/how-it-works.md) · When to use which skill: [documentation/when-to-use.md](./documentation/when-to-use.md) · Full standard: [documentation/the-standard.md](./documentation/the-standard.md).
+[Reading loop](./guide/reading-loop.md) · [Which skill](./guide/which-skill.md) · [Rules](./guide/rules.md).
 
 ---
 
@@ -84,15 +84,15 @@ A mismatch found by the agent is logged as **needs a check**, not as a proven er
 
 ---
 
-## Docs & policy
+## Guide
 
 | Page | Contents |
 |---|---|
-| [Quickstart](./documentation/quickstart.md) | Install → attach → invoke → spot-check |
-| [Install](./documentation/install.md) | `npx skills add`, local script, Claude.ai, Codex, manual |
-| [How it works](./documentation/how-it-works.md) | Gate → read → cite → weak points → no verdict |
-| [When to use](./documentation/when-to-use.md) | Use / don’t use, skill picker |
-| [The standard](./documentation/the-standard.md) | Six pack rules + shared ops rules |
+| [First run](./guide/first-run.md) | Install → attach → invoke → spot-check |
+| [Setup](./guide/setup.md) | Installer, local script, Claude.ai, Codex, manual |
+| [Reading loop](./guide/reading-loop.md) | Gate → read → cite → weak points → no verdict |
+| [Which skill](./guide/which-skill.md) | Use / skip, skill picker |
+| [Rules](./guide/rules.md) | Six pack rules + shared ops rules |
 
 Also: [DISCLAIMER.md](./DISCLAIMER.md) · [CONTRIBUTING.md](./CONTRIBUTING.md) · [SECURITY.md](./SECURITY.md)
 
