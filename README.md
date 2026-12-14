@@ -1,43 +1,107 @@
-# Market Skills — AI skills for Indian markets
+# Market Skills
 
-Six AI skills that read Indian market documents the way a compliance analyst does: source first, weak points first, no verdicts.
+Six AI skills for reading Indian market filings: IPO offer documents, SEBI orders, earnings calls, annual reports, corporate-action notices, and mutual fund factsheets.
 
-Built by **Abhilash Rathod** — trade surveillance and compliance, NISM PGDM (Securities Markets). [abhilashrathod.com](https://abhilashrathod.com)
+Each skill is a fixed reading procedure — official document only, every figure cited to a page or paragraph, weak points before narrative, and no buy / sell / subscribe language.
 
-## The skills
+**Author:** Abhilash Rathod — trade surveillance and compliance, NISM PGDM (Securities Markets) · [abhilashrathod.com](https://abhilashrathod.com)
 
-| Skill | Give it | You get |
+---
+
+## Skills
+
+| Skill | Input | Output |
 |---|---|---|
-| [ipo-breakdown](skills/ipo-breakdown/SKILL.md) | An IPO DRHP / RHP | Red flags, issue structure, financials, peer valuation, risks |
-| [sebi-order-decoder](skills/sebi-order-decoder/SKILL.md) | A SEBI enforcement order | The story, timeline, how it was caught, penalty, lesson |
+| [ipo-breakdown](skills/ipo-breakdown/SKILL.md) | IPO DRHP / RHP | Red flags first, issue structure, financials, peers, risks — no price from memory |
+| [sebi-order-decoder](skills/sebi-order-decoder/SKILL.md) | SEBI enforcement order | Story, timeline, detection method, penalty, lesson |
 | [earnings-promise-tracker](skills/earnings-promise-tracker/SKILL.md) | Earnings call transcripts | Promise-vs-delivery scorecard |
-| [annual-report-red-flags](skills/annual-report-red-flags/SKILL.md) | An annual report | Accounting, governance and related-party flags |
-| [corporate-action-explainer](skills/corporate-action-explainer/SKILL.md) | A bonus, split, buyback, rights, dividend, demerger or merger announcement | What happens to your shares, step by step |
-| [mf-factsheet-reader](skills/mf-factsheet-reader/SKILL.md) | A mutual fund factsheet | Cost, risk, holdings and overlap in plain words |
+| [annual-report-red-flags](skills/annual-report-red-flags/SKILL.md) | Annual report | Accounting, governance, related-party flags |
+| [corporate-action-explainer](skills/corporate-action-explainer/SKILL.md) | Bonus / split / buyback / rights / dividend / demerger / merger filing | What happens to shares, step by step |
+| [mf-factsheet-reader](skills/mf-factsheet-reader/SKILL.md) | Mutual fund factsheet | Cost, risk, holdings, overlap in plain words |
 
-## The standard every skill follows
+Worked runs on public filings: [`examples/`](./examples/).
 
-1. **Source first** — reads only the official document. No figures from memory.
-2. **Cited** — every number has a page or paragraph number.
-3. **Weak points first** — red flags come before anything else.
-4. **No verdict** — no buy / sell / subscribe calls, no price targets.
-5. **Plain words** — each term explained once, in the order things happen.
-6. **Check, not error** — a mismatch in a document is marked "needs a check" until a person reads the page.
+---
 
-## How to use
+## Install
 
-**Claude (claude.ai):** Settings → Capabilities → Skills → upload the skill folder (zipped).
-**Claude Code:** copy a skill folder into `~/.claude/skills/`.
-**Other AI tools:** paste the contents of `SKILL.md` as instructions, then attach your document.
+```bash
+npx skills add VitruvianBrain/market-skills
+```
 
-## Examples
+Or from a clone:
 
-See [`examples/`](examples/) — test runs on real public documents, with their known gaps. (6 of 6 done)
+```bash
+bash tools/install-skills.sh
+```
+
+Restart the agent, attach an **official** PDF, then invoke by name (`/ipo-breakdown`, “run sebi-order-decoder on this order”, …) or let the skill match the document type.
+
+Claude.ai: zip a skill folder → Settings → Capabilities → Skills → upload.
+
+More paths: [guide/setup.md](./guide/setup.md).
+
+---
+
+## First run
+
+1. Install the pack.
+2. Attach a public RHP or SEBI order PDF.
+3. Run `/ipo-breakdown` or `/sebi-order-decoder`.
+4. Open one cited page and spot-check a figure.
+
+Details: [guide/first-run.md](./guide/first-run.md).
+
+---
+
+## Reading rules
+
+Every skill follows the same rules (also in [`shared/`](./shared/) and synced into each `SKILL.md`):
+
+1. **Source first** — official document only; no numbers from memory.
+2. **Cited** — page or paragraph on every figure.
+3. **Weak points first** — red flags and “needs a check” before the story.
+4. **No verdict** — no buy / sell / subscribe / price target.
+5. **Plain words** — terms explained once, in time order.
+6. **Check, not error** — mismatches wait for a human page read.
+
+[Reading loop](./guide/reading-loop.md) · [Which skill](./guide/which-skill.md) · [Rules](./guide/rules.md).
+
+---
+
+## Tested filings
+
+| Skill | Filing | Result |
+|---|---|---|
+| sebi-order-decoder | SEBI final order (front-running, 78 pp.) | Pass |
+| earnings-promise-tracker | Titan — 5 calls, Q2 FY26 → Q2 FY27 | Pass with gaps → fixed |
+| annual-report-red-flags | Titan AR FY26 | Pass with gaps → fixed |
+| mf-factsheet-reader | PPFAS Nov 2026 | Pass with gaps → fixed |
+| ipo-breakdown | German Green Steel full RHP | Pass with gaps |
+| corporate-action-explainer | Tech Mahindra BSE filings | Pass with gaps |
+
+A mismatch found by the agent is logged as **needs a check**, not as a proven error, until a person reads the page.
+
+---
+
+## Guide
+
+| Page | Contents |
+|---|---|
+| [First run](./guide/first-run.md) | Install → attach → invoke → spot-check |
+| [Setup](./guide/setup.md) | Installer, local script, Claude.ai, Codex, manual |
+| [Reading loop](./guide/reading-loop.md) | Gate → read → cite → weak points → no verdict |
+| [Which skill](./guide/which-skill.md) | Use / skip, skill picker |
+| [Rules](./guide/rules.md) | Six pack rules + shared ops rules |
+
+Also: [DISCLAIMER.md](./DISCLAIMER.md) · [CONTRIBUTING.md](./CONTRIBUTING.md) · [SECURITY.md](./SECURITY.md)
+
+---
 
 ## Disclaimer
 
-See [DISCLAIMER.md](DISCLAIMER.md). These skills are for education. They are not investment, tax or legal advice, and not research recommendations or investment advice under the SEBI (Research Analysts) or (Investment Advisers) Regulations.
+See [DISCLAIMER.md](./DISCLAIMER.md). Education only. Not investment, tax or legal advice. Not research recommendations or investment advice under the SEBI (Research Analysts) or (Investment Advisers) Regulations. Author is not a SEBI-registered RA or IA. Personal project — not related to any employer.
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT — see [LICENSE](./LICENSE).

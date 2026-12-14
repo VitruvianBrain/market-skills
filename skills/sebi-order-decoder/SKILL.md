@@ -1,6 +1,7 @@
 ---
 name: "sebi-order-decoder"
 description: "Use when the user shares a SEBI order (adjudication, WTM, settlement, interim) or asks what happened in a SEBI enforcement case, to turn it into a plain story with the lesson."
+license: MIT
 ---
 
 # SEBI Order Decoder

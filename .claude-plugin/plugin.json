@@ -1,0 +1,21 @@
+{
+  "name": "market-skills",
+  "version": "0.2.0",
+  "description": "Six AI skills for Indian market documents: IPO RHPs, SEBI orders, earnings calls, annual reports, corporate actions, and mutual fund factsheets. Source first, cited, no verdicts.",
+  "author": {
+    "name": "Abhilash Rathod"
+  },
+  "homepage": "https://github.com/VitruvianBrain/market-skills#readme",
+  "repository": "https://github.com/VitruvianBrain/market-skills",
+  "license": "MIT",
+  "keywords": [
+    "india",
+    "markets",
+    "sebi",
+    "ipo",
+    "compliance",
+    "filings",
+    "mutual-funds",
+    "skills"
+  ]
+}

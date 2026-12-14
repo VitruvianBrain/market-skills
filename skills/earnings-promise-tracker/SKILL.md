@@ -1,6 +1,7 @@
 ---
 name: "earnings-promise-tracker"
 description: "Use when the user shares earnings call transcripts or investor presentations of an Indian listed company and wants to compare what management promised with what they delivered."
+license: MIT
 ---
 
 # Earnings Call Promise Tracker

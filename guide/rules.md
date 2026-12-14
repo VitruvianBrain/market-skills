@@ -1,0 +1,22 @@
+# Rules
+
+These six rules apply to every skill. They are maintained in [`shared/`](../shared/) and synced into each `SKILL.md`.
+
+1. **Source first** — only the official document; no figures from memory.
+2. **Cited** — every number has a page or paragraph number.
+3. **Weak points first** — red flags and status before the story.
+4. **No verdict** — no buy / sell / subscribe / tender / switch; no price targets.
+5. **Plain words** — each term explained once, in the order things happen.
+6. **Check, not error** — a mismatch is “needs a check” until a person reads the page.
+
+## Also in every skill
+
+- Wrong or missing document → ask for the official filing.
+- Scanned / unreadable PDF → stop; do not invent numbers from images.
+- Partial read → say which pages were read and which were not.
+- Indian units in ₹ crore; dates as DD-MMM-YYYY.
+- Self-calculated figures labelled `calculated` with inputs shown.
+
+## Legal framing
+
+See [DISCLAIMER.md](../DISCLAIMER.md). Educational use only. Author is not a SEBI-registered Investment Adviser or Research Analyst. Not related to any employer.
