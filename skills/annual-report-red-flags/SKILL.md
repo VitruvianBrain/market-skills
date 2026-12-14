@@ -1,6 +1,7 @@
 ---
 name: "annual-report-red-flags"
 description: "Use when the user shares an Indian listed company's annual report and wants a red-flag check of accounts, governance and related parties in plain words."
+license: MIT
 ---
 
 # Annual Report Red-Flag Reader

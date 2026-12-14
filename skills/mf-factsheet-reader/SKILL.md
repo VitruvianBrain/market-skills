@@ -1,6 +1,7 @@
 ---
 name: "mf-factsheet-reader"
 description: "Use when the user shares an Indian mutual fund factsheet or scheme document, or names a fund, and wants its cost, risk, holdings and overlap explained in plain words."
+license: MIT
 ---
 
 # MF Factsheet Reader

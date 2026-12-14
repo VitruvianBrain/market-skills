@@ -1,6 +1,7 @@
 ---
 name: "ipo-breakdown"
 description: "Use when the user shares an Indian IPO DRHP or RHP (or names an upcoming IPO) and wants a plain-language breakdown, red flags and peer comparison."
+license: MIT
 ---
 
 # IPO Breakdown (India)

@@ -1,6 +1,7 @@
 ---
 name: "corporate-action-explainer"
 description: "Use when the user asks what a bonus, split, buyback, rights issue, dividend, demerger or merger does to an Indian shareholder's holding, step by step."
+license: MIT
 ---
 
 # Corporate Action Explainer
