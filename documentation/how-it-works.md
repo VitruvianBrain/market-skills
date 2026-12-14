@@ -2,48 +2,47 @@
 
 [← back to README](../README.md)
 
-Market Skills are **document procedures**, not a second model. Each skill is a strict playbook the agent must follow when you attach an Indian market filing.
+Market Skills are document playbooks. The agent follows a fixed order when you attach an Indian market filing; it is not a second model or a multi-agent swarm.
 
-## The loop
+## Steps in a run
 
-1. **Gate the document.** If there is no official filing, or the file is news / a blog / the wrong type, the skill stops and asks for the right document.
-2. **Read only what is given.** Figures come from the attached PDF or official URL. Memory is banned for numbers.
-3. **Cite every claim.** Page number (or SEBI paragraph). Calculated figures are labelled `calculated` with inputs shown.
-4. **Surface weak points first.** Red flags, status, missing pages, and “needs a check” mismatches appear before the narrative.
+1. **Gate.** No official filing, or a news/blog/wrong type → stop and ask for the right document.
+2. **Read.** Numbers come only from the attached PDF or official URL. Memory is not allowed for figures.
+3. **Cite.** Page number (or SEBI paragraph). Self-calculated figures are labelled `calculated` with inputs shown.
+4. **Weak points first.** Red flags, status, unread pages, and “needs a check” mismatches before the narrative.
 5. **No verdict.** No buy / sell / subscribe / tender / switch. Facts and structure only.
-6. **Self-check.** Before sending, the skill re-reads its own output against the shared checklist (citations, no advice language, mismatches marked).
+6. **Self-check.** Before send, the shared checklist in each skill is applied (citations, no advice language, mismatches marked).
 
-Shared rules live in [`shared/`](../shared/) and are synced into every `SKILL.md` by `python3 tools/sync-shared.py`.
+Pack-wide rules live in [`shared/`](../shared/) and are written into every `SKILL.md` by `python3 tools/sync-shared.py`.
 
-## Why this shape
+## Why the order is fixed
 
-Generic chat answers on markets fail in three ways:
+Unconstrained chat on market PDFs often:
 
-- They invent a number that “sounds right”.
-- They bury the bad news under a summary.
-- They end with a soft recommendation.
+- invents a plausible number,
+- hides the bad news under a summary,
+- ends with soft “be careful” advice.
 
-These skills invert that: **source → cite → weak points → plain story → disclaimer**.
+These skills force the opposite path: **source → cite → weak points → plain story → disclaimer**.
 
-## Isolation from advice risk
+## Advice boundary
 
-The pack is built for education and document literacy under SEBI Research Analyst / Investment Adviser rules as interpreted for a **non-registered** author:
+The pack is for education and document literacy. The author is not a SEBI-registered Research Analyst or Investment Adviser ([DISCLAIMER.md](../DISCLAIMER.md)):
 
-- Facts only; no price targets; no GMP; no “cheap / expensive”.
-- A mismatch in the document is **needs a check**, not an “error”, until a person reads the page.
-- The [disclaimer](../DISCLAIMER.md) states the author is not a SEBI-registered RA or IA.
+- Facts only; no price targets; no GMP; no “cheap / expensive” verdicts.
+- A document mismatch is **needs a check**, not an “error”, until a person reads the page.
 
 ## Cost
 
-One skill run ≈ one long document read in your agent. There is no multi-agent fan-out. Cost scales with PDF length and how much of the file the agent can load. For RHPs and annual reports, upload the file; do not rely on a partial web fetch.
+One run ≈ one long document read inside your existing agent. There is no parallel fan-out. Cost grows with PDF length and how much of the file the agent can load. Prefer uploading RHPs and annual reports over partial web fetches.
 
-## Companion pieces
+## Repo layout
 
-| Piece | Role |
+| Path | Role |
 |---|---|
 | `skills/*/SKILL.md` | Runnable skill |
 | `shared/*.md` | Master rules, synced into skills |
 | `examples/` | Real test runs on public filings |
 | `tools/pdf2txt.js` | Local PDF → text helper (macOS PDFKit) |
 | `tools/sync-shared.py` | Keep shared blocks identical across skills |
-| `tools/install-skills.sh` | Copy pack into `~/.claude/skills/` |
+| `tools/install-skills.sh` | Copy pack into a skills directory |

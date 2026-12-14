@@ -2,42 +2,41 @@
 
 [← back to README](../README.md)
 
-## 1. Install the pack
+## Install
 
 ```bash
-# When the repo is public (or you have access):
 npx skills add VitruvianBrain/market-skills
 
-# Or from a local clone:
+# Or, from a local clone of this repo:
 bash tools/install-skills.sh
 ```
 
-Restart your agent. See [install.md](./install.md) for Claude.ai zip upload, Cursor, Codex, and manual paths.
+Restart the agent. Paths for Claude.ai zip upload, Codex, Cursor, and manual copy: [install.md](./install.md).
 
-## 2. Attach an official document
+## Attach the filing
 
-Give the skill the filing itself — not a news article.
+Use the official document — not a news write-up.
 
-| You want | Attach | Invoke |
+| Goal | Document | Command |
 |---|---|---|
-| IPO red flags | DRHP / RHP PDF | `/ipo-breakdown` or “run ipo-breakdown on this RHP” |
-| SEBI case story | SEBI order PDF | `/sebi-order-decoder` |
+| IPO red flags | DRHP / RHP PDF | `/ipo-breakdown` |
+| SEBI case reading | SEBI order PDF | `/sebi-order-decoder` |
 | Promise vs delivery | Call transcripts | `/earnings-promise-tracker` |
-| Accounts / governance flags | Annual report | `/annual-report-red-flags` |
-| What a bonus/split does | BSE/NSE announcement | `/corporate-action-explainer` |
+| Accounts / governance | Annual report | `/annual-report-red-flags` |
+| Bonus / split / buyback | BSE/NSE announcement | `/corporate-action-explainer` |
 | Fund cost and holdings | Factsheet / SID | `/mf-factsheet-reader` |
 
-## 3. Read the output in order
+## Read the answer in order
 
-Every skill puts **weak points / status first**, then the facts with page or paragraph citations, then a short disclaimer. If something is missing from the document, it says **Not given** — it does not invent a figure.
+Weak points or status come first, then cited facts, then the short disclaimer. Missing items are **Not given in the document** — not guessed.
 
-## 4. Check one citation
+## Spot-check one number
 
-Pick any number in the output. Open the cited page. If it matches, the run is useful. If not, treat the whole run as a draft and re-run with a clearer PDF (text, not a scan).
+Open the cited page for any figure. Match → keep the run. Mismatch or scan-only PDF → treat as a draft and re-run with a clearer text PDF.
 
-## Next
+## More
 
 - [When to use](./when-to-use.md)
 - [How it works](./how-it-works.md)
 - [The standard](./the-standard.md)
-- Real runs: [`examples/`](../examples/)
+- [`examples/`](../examples/)

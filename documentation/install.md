@@ -2,72 +2,67 @@
 
 [← back to README](../README.md)
 
-Market Skills ships as an **agent skill pack** (six `SKILL.md` folders). There is no separate CLI runtime — the agent that loads the skill *is* the runner.
+Market Skills is a pack of six `SKILL.md` folders. There is no separate runtime or npm package — your coding agent loads the skill and runs it when you attach a filing.
 
-## One command, every agent
+## Recommended: skills CLI
 
 ```bash
 npx skills add VitruvianBrain/market-skills
 ```
 
-The [`skills`](https://github.com/vercel-labs/skills) CLI detects which agent you use and drops each folder under `skills/` into the right place. Supports Claude Code, Claude.ai, Cursor, Codex, Cline, Continue, Gemini CLI, Windsurf, and many more.
-
-Restart your agent. Skills trigger when you attach the matching document type, or when you invoke them by name (for example `/ipo-breakdown` or “use sebi-order-decoder on this order”).
-
-Useful flags:
+This uses the open [`skills`](https://github.com/vercel-labs/skills) installer. It places each folder from `skills/` where your agent looks for skills (Claude Code, Cursor, Codex, and others).
 
 ```bash
-npx skills add VitruvianBrain/market-skills -g              # global install
+npx skills add VitruvianBrain/market-skills -g                 # global
 npx skills add VitruvianBrain/market-skills -a claude-code -a cursor
-npx skills add VitruvianBrain/market-skills --copy
 npx skills add VitruvianBrain/market-skills --list
 ```
 
-> **Private repo note:** until the GitHub repo is public, `npx skills add` needs a machine that can clone `VitruvianBrain/market-skills`. Use the local install script below if you already have the clone.
+If the GitHub repo is still private, the installer needs credentials that can clone it. Otherwise use the local script below on a machine that already has the repo.
 
-## Local install (from clone)
+After install, restart the agent. Skills fire when you attach a matching document, or when you name them (`/ipo-breakdown`, “use sebi-order-decoder on this order”).
+
+## Local script (from this repo)
 
 ```bash
 git clone https://github.com/VitruvianBrain/market-skills.git
 cd market-skills
-bash tools/install-skills.sh          # → ~/.claude/skills/<name>/
+bash tools/install-skills.sh
 bash tools/install-skills.sh --dry-run
 ```
 
-The script copies each `skills/<name>/` folder into `~/.claude/skills/<name>/`. Override the target with `SKILLS_DIR=/path bash tools/install-skills.sh`.
+Default target: `~/.claude/skills/<name>/SKILL.md`. Override with `SKILLS_DIR=/path bash tools/install-skills.sh` (for example `~/.codex/skills`).
 
-## Claude.ai (web / desktop)
+## Claude.ai
 
-1. Zip one skill folder, or use a pack zip from a release / site download.
-2. Settings → Capabilities → Skills → upload the zip.
-3. Attach the official PDF in the chat, then name the skill or let it auto-match.
+1. Zip a single skill folder (or a pack zip if you publish one).
+2. Settings → Capabilities → Skills → upload.
+3. In chat, attach the official PDF and name the skill.
 
-## Codex (OpenAI)
+## Codex
 
 ```bash
 npx skills add VitruvianBrain/market-skills -a codex -g
 ```
 
-Or copy folders into `~/.codex/skills/<name>/SKILL.md`. Keep each skill’s YAML `description` on **one line** (≤600 chars) — some Codex builds fail on multi-line descriptions.
+Or copy into `~/.codex/skills/<name>/SKILL.md`. Keep each skill’s YAML `description` on one line (≤600 characters); some Codex builds reject multi-line descriptions.
 
 ## Manual copy
 
 ```bash
-# Claude Code (global) — one skill
 mkdir -p ~/.claude/skills/ipo-breakdown
 cp skills/ipo-breakdown/SKILL.md ~/.claude/skills/ipo-breakdown/SKILL.md
 
-# Claude Code (per-project)
 mkdir -p .claude/skills/ipo-breakdown
 cp skills/ipo-breakdown/SKILL.md .claude/skills/ipo-breakdown/SKILL.md
 ```
 
-For agents without a skills folder: paste the body of `SKILL.md` (skip the YAML frontmatter) into the system prompt or rules field, then attach the document.
+Agents without a skills directory: paste the body of `SKILL.md` (omit the YAML frontmatter) into system instructions, then attach the document.
 
-## Claude plugin marketplace
+## Claude Code plugin files
 
-This repo includes [`.claude-plugin/`](../.claude-plugin/) (`plugin.json` + `marketplace.json`) so Claude Code can load the pack as a plugin when that path is supported on your build.
+[`.claude-plugin/`](../.claude-plugin/) holds `plugin.json` and `marketplace.json` for builds that load a repo as a plugin marketplace entry.
 
-## What you do *not* install
+## What this pack does not need
 
-There is no `npm install` package and no API key for Market Skills itself. The skills run inside your existing agent. You only need access to the official PDF or filing you want analysed.
+No API key and no `npm install` for Market Skills itself. You only need your agent plus the official PDF or filing URL.

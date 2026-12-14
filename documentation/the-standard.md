@@ -2,18 +2,18 @@
 
 [← back to README](../README.md)
 
-Every skill in this pack follows the same six rules. They are also embedded in each `SKILL.md` via [`shared/`](../shared/).
+These six rules apply to every skill in the pack. They are maintained in [`shared/`](../shared/) and synced into each `SKILL.md`.
 
-1. **Source first** — reads only the official document. No figures from memory.
+1. **Source first** — only the official document; no figures from memory.
 2. **Cited** — every number has a page or paragraph number.
-3. **Weak points first** — red flags and status come before the story.
+3. **Weak points first** — red flags and status before the story.
 4. **No verdict** — no buy / sell / subscribe / tender / switch; no price targets.
 5. **Plain words** — each term explained once, in the order things happen.
-6. **Check, not error** — a mismatch in a document is “needs a check” until a person reads the page.
+6. **Check, not error** — a mismatch is “needs a check” until a person reads the page.
 
 ## Shared operational rules
 
-Also enforced in every skill:
+Also in every skill:
 
 - Wrong or missing document → ask for the official filing.
 - Scanned / unreadable PDF → stop; do not invent numbers from images.
